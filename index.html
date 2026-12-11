@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#18399b">
+<title>English Grammar Games | Al Bayan Modern Schools</title>
+<style>
+:root{--navy:#142b78;--blue:#2850c7;--gold:#ffbd3f;--cream:#fff9e9;--ink:#26324a;--green:#12a879;--orange:#f06a19;--purple:#6536d8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:linear-gradient(145deg,#fff9ee,#edf2ff);color:var(--ink)}
+header{position:sticky;top:0;z-index:5;background:linear-gradient(100deg,#172b80,#3158d5);color:white;padding:14px max(18px,calc((100vw - 1050px)/2));box-shadow:0 4px 15px #182b7130}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:54px;height:54px;border:3px solid var(--gold);border-radius:15px;background:#fff;color:var(--navy);display:grid;place-items:center;font-weight:900;font-size:18px;flex-shrink:0}.brand h1{font-size:clamp(17px,3vw,23px);margin:0;line-height:1.2}.brand p{margin:3px 0 0;color:#ffd36d;font-weight:700;font-size:13px}
+main{max-width:1050px;margin:24px auto;padding:0 16px 45px}.hero{background:linear-gradient(140deg,#142a78,#294cc1 65%,#6536a9);color:#fff;border:6px solid var(--gold);border-radius:28px;padding:28px 22px;text-align:center;box-shadow:0 12px 26px #152c7030;overflow:hidden;position:relative}.hero:before,.hero:after{content:"×";position:absolute;color:#ffffff20;font-size:100px;font-weight:900;top:5px}.hero:before{left:20px}.hero:after{right:25px;content:"7"}.school-mark{width:90px;height:75px;margin:0 auto 12px;border:3px solid var(--gold);border-radius:18px;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:14px;font-weight:900}.hero h2{color:var(--gold);font-size:clamp(24px,5vw,38px);margin:8px 0}.hero h3{margin:0 0 10px;font-size:22px}.hero p{margin:0 auto;max-width:650px;color:#e8edff}.pill{display:inline-block;background:var(--gold);color:#253b8e;padding:8px 20px;border-radius:30px;font-weight:800;margin:14px 0 0}
+.rules{margin:22px 0;background:#fff9e8;border:2px dashed #e8b844;border-radius:20px;padding:18px 22px}.rules h3{margin:0 0 10px;color:#a54b12}.rules ul{padding-left:22px;margin:0;line-height:1.9}.section-title{text-align:center;color:#1b347f;margin:30px 0 18px;font-size:24px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.game{border:0;border-radius:20px;color:#fff;text-align:left;padding:20px;min-height:126px;cursor:pointer;box-shadow:0 7px 0 #182b7120,0 12px 20px #182b7115;transition:.15s;font:inherit}.game:hover{transform:translateY(-3px)}.game strong{display:block;font-size:21px;margin-bottom:5px}.game span{opacity:.94;font-size:14px}.game .emoji{float:right;font-size:35px;margin-left:8px}.g1{background:linear-gradient(110deg,#19358f,#3b64dc)}.g2{background:linear-gradient(110deg,#07875c,#20b783)}.g3{background:linear-gradient(110deg,#d94c12,#ff861e)}.g4{background:linear-gradient(110deg,#bd690d,#f3b633)}.g5{background:linear-gradient(110deg,#087d8c,#13b5a4)}.g6{background:linear-gradient(110deg,#5720bb,#6849ed)}.g7{background:linear-gradient(110deg,#9b327e,#d34a9b)}
+#play{display:none;background:#fff;border:2px solid #dce4ff;border-radius:24px;padding:22px;margin-top:22px;box-shadow:0 10px 25px #142b7815}#play.active{display:block}.playtop{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.tag{background:#edf1ff;color:#1d388c;padding:7px 12px;border-radius:30px;font-weight:800;font-size:13px}.progress{height:9px;background:#e9edf7;border-radius:20px;overflow:hidden;margin:16px 0}.progress div{height:100%;width:0;background:linear-gradient(90deg,#ffb52f,#16aa82);transition:.25s}.question{font-size:clamp(20px,4vw,27px);font-weight:800;text-align:center;margin:24px 0 18px;line-height:1.45}.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.answer{border:2px solid #dce4f7;background:#f8faff;border-radius:15px;padding:14px 12px;font-size:17px;font-weight:750;color:#25345a;cursor:pointer;min-height:58px}.answer:hover:not(:disabled){border-color:#3158d5;background:#eef2ff}.answer:disabled{cursor:default}.answer.correct{background:#e4f8ee;border-color:#16a36e;color:#08724b}.answer.wrong{background:#fff0ed;border-color:#e36b53;color:#a33a27}.feedback{min-height:52px;margin:16px 0 8px;padding:12px;border-radius:12px;background:#f4f6fc;line-height:1.5}.feedback.good{background:#e9f9f0;color:#086d48}.feedback.bad{background:#fff1ed;color:#9b3828}.actions{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}.btn{border:0;border-radius:13px;padding:12px 20px;font-size:16px;font-weight:800;cursor:pointer;background:#2448b5;color:white}.btn.secondary{background:#edf1ff;color:#233b8e}.btn:disabled{opacity:.45;cursor:not-allowed}.hidden{display:none!important}.result{text-align:center;padding:22px}.result .score{font-size:48px;color:#1c3c9b;font-weight:900}.timer{font-weight:900;color:#c34b13}.foot{text-align:center;color:#78829a;font-size:13px;margin-top:28px}
+@media(max-width:560px){main{margin-top:16px}.hero{padding:24px 14px}.answers{grid-template-columns:1fr}.game{min-height:112px}#play{padding:16px}.rules{padding:15px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">AB</div><div><h1>Al Bayan Modern Schools</h1><p>ENGLISH GRAMMAR GAMES · PRIMARY STAGE</p></div></div></header>
+<main>
+<section class="hero">
+ <div class="school-mark">AL BAYAN<br>MODERN<br>SCHOOLS</div>
+ <h2>English Grammar Games</h2><h3>Primary Stage</h3>
+ <p>Learn, practise and enjoy English grammar through fun interactive challenges!</p>
+ <div class="pill">THE THREE TENSES</div>
+</section>
+<section class="rules"><h3>💡 Remember before you play</h3>
+<ul>
+<li><b>Past Simple:</b> yesterday, last week, ago. Example: She visited her aunt yesterday.</li>
+<li><b>Present Simple:</b> every day, usually, always. Example: He plays football every day.</li>
+<li><b>Present Continuous:</b> now, at the moment. Example: They are studying now.</li>
+<li>Read each sentence carefully and look for time expressions.</li>
+</ul></section>
+<h2 class="section-title">Choose a game to start</h2>
+<section class="games">
+<button class="game g1" onclick="startGame('multiple')"><b class="emoji">📋</b><strong>Multiple Choice</strong><span>20 questions to test yourself</span></button>
+<button class="game g2" onclick="startGame('goal')"><b class="emoji">⚽</b><strong>Score a Goal</strong><span>Choose the right answer and score!</span></button>
+<button class="game g3" onclick="startGame('target')"><b class="emoji">🎯</b><strong>Moving Targets</strong><span>Hit the correct answer</span></button>
+<button class="game g4" onclick="startGame('truefalse')"><b class="emoji">✔️</b><strong>True or False</strong><span>Decide if the sentence is correct</span></button>
+<button class="game g5" onclick="startGame('clock')"><b class="emoji">⏱️</b><strong>Beat the Clock</strong><span>Answer before time runs out</span></button>
+<button class="game g6" onclick="startGame('millionaire')"><b class="emoji">🏆</b><strong>Who Wants to Be a Millionaire?</strong><span>One wrong answer ends the contest!</span></button>
+<button class="game g7" onclick="startGame('mixed')"><b class="emoji">🎓</b><strong>Mixed Tenses Challenge</strong><span>Mix all three tenses together</span></button>
+</section>
+<section id="play">
+ <div class="playtop"><span class="tag" id="gameName">Multiple Choice</span><span class="tag" id="counter">Question 1 / 20</span><span class="tag" id="score">⭐ 0</span><span class="tag timer hidden" id="timer">⏱ 15</span></div>
+ <div class="progress"><div id="bar"></div></div>
+ <div id="quizArea">
+  <div class="question" id="question"></div>
+  <div class="answers" id="answers"></div>
+  <div class="feedback" id="feedback">Choose your answer.</div>
+  <div class="actions"><button class="btn secondary" onclick="backToGames()">← Games</button><button class="btn" id="next" onclick="nextQuestion()" disabled>Next question →</button></div>
+ </div>
+ <div class="result hidden" id="result"><div style="font-size:48px">🏅</div><h2>Great effort!</h2><div class="score" id="finalScore">0 / 20</div><p id="resultText"></p><button class="btn" onclick="startGame(currentMode)">Play again</button> <button class="btn secondary" onclick="backToGames()">Choose another game</button></div>
+</section>
+<div class="foot">© Al Bayan Modern Schools · English Department</div>
+</main>
+<script>
+const bank=[
+["She _____ to school yesterday.","goes","went","is going","go",1,"Yesterday tells us to use the Past Simple: went."],
+["My father _____ coffee every morning.","drink","drinks","is drinking","drank",1,"For a daily habit with 'my father', use drinks."],
+["Look! The baby _____.","cries","cried","is crying","cry",2,"'Look!' shows an action happening now: is crying."],
+["We _____ a film last night.","watch","watches","watched","are watching",2,"'Last night' needs the Past Simple: watched."],
+["Mona usually _____ her homework after school.","do","does","is doing","did",1,"'Usually' shows a habit; Mona takes does."],
+["They _____ football at the moment.","play","played","plays","are playing",3,"'At the moment' needs are + verb-ing."],
+["I _____ my grandmother two days ago.","visit","visited","visits","am visiting",1,"'Two days ago' signals the Past Simple: visited."],
+["Ali _____ his teeth twice a day.","brush","brushed","brushes","is brushing",2,"A regular routine with Ali takes brushes."],
+["Be quiet! The students _____.","study","studied","are studying","studies",2,"'Be quiet!' suggests an action happening now."],
+["_____ you watch TV yesterday?","Do","Does","Are","Did",3,"Use Did to form a Past Simple question."],
+["She _____ like fish.","don't","doesn't","isn't","didn't",1,"Present Simple negative with she: doesn't + base verb."],
+["I _____ reading a story now.","am","is","are","was",0,"With I in the Present Continuous, use am."],
+["Last Friday, we _____ our uncle.","visit","visits","visited","are visiting",2,"'Last Friday' signals the Past Simple."],
+["The sun _____ in the east.","rise","rises","is rising","rose",1,"A general fact takes the Present Simple: rises."],
+["Listen! Someone _____ at the door.","knocks","knocked","is knocking","knock",2,"'Listen!' signals an action happening now."],
+["They _____ to the club every weekend.","go","goes","are going","went",0,"'Every weekend' shows a habit; they go."],
+["He _____ his bag yesterday.","doesn't forget","isn't forgetting","didn't forget","don't forget",2,"Past Simple negative: didn't + base verb."],
+["What _____ you doing now?","do","did","are","is",2,"Present Continuous question: are you doing."],
+["My sister _____ English very well.","speak","speaks","is speaking","spoke",1,"A general ability takes the Present Simple: speaks."],
+["We _____ lunch when you called?","have","had","are having","has",1,"The completed past action uses had."],
+["The boys _____ in the garden now.","play","plays","played","are playing",3,"'Now' signals are playing."],
+["Sara _____ her room every Friday.","clean","cleans","cleaned","is cleaning",1,"A repeated routine with Sara takes cleans."],
+["_____ he go to school by bus?","Do","Does","Is","Did",1,"Present Simple question with he: Does he go...?"],
+["I _____ my keys last week.","lose","loses","lost","am losing",2,"'Last week' signals the Past Simple: lost."],
+["Mum _____ dinner at the moment.","cooks","cooked","is cooking","cook",2,"'At the moment' needs is cooking."]
+];
+const modes={multiple:"Multiple Choice",goal:"Score a Goal",target:"Moving Targets",truefalse:"True or False",clock:"Beat the Clock",millionaire:"Who Wants to Be a Millionaire?",mixed:"Mixed Tenses Challenge"};
+let currentMode="multiple",questions=[],index=0,points=0,locked=false,interval=null,timeLeft=15,eliminated=false;
+function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
+function makeQuestions(mode){
+ let q=shuffle(bank).slice(0,20);
+ if(mode==="truefalse") return q.map((x)=>{let truth=Math.random()>.5;let chosen=truth?x[x[5]+1]:x[(x[5]+1)%4+1];return {text:x[0].replace("_____",chosen),opts:["True","False"],correct:truth?0:1,explain:truth?x[6]:"The verb form does not match the time expression. The correct form is: "+x[x[5]+1]+"."}});
+ return q.map(x=>({text:x[0],opts:x.slice(1,5),correct:x[5],explain:x[6]}));
+}
+function startGame(mode){
+ clearInterval(interval);currentMode=mode;questions=makeQuestions(mode);index=0;points=0;eliminated=false;
+ document.getElementById("play").classList.add("active");document.getElementById("quizArea").classList.remove("hidden");document.getElementById("result").classList.add("hidden");
+ document.getElementById("gameName").textContent=modes[mode];document.getElementById("timer").classList.toggle("hidden",mode!=="clock");
+ document.getElementById("play").scrollIntoView({behavior:"smooth",block:"start"});render();
+}
+function render(){
+ locked=false;let q=questions[index];document.getElementById("counter").textContent=`Question ${index+1} / ${questions.length}`;document.getElementById("score").textContent=`⭐ ${points}`;document.getElementById("bar").style.width=`${index/questions.length*100}%`;
+ document.getElementById("question").textContent=q.text;document.getElementById("feedback").className="feedback";document.getElementById("feedback").textContent="Choose your answer.";document.getElementById("next").disabled=true;document.getElementById("next").textContent=index===questions.length-1?"See my result":"Next question →";
+ let answers=document.getElementById("answers");answers.innerHTML="";
+ q.opts.forEach((opt,i)=>{let b=document.createElement("button");b.className="answer";b.textContent=(currentMode==="truefalse"?"":String.fromCharCode(65+i)+". ")+opt;b.onclick=()=>choose(i,b);answers.appendChild(b)});
+ if(currentMode==="clock"){timeLeft=15;updateTimer();clearInterval(interval);interval=setInterval(()=>{timeLeft--;updateTimer();if(timeLeft<=0){clearInterval(interval);if(!locked)choose(-1,null)}},1000)}
+}
+function updateTimer(){document.getElementById("timer").textContent="⏱ "+timeLeft+"s"}
+function choose(choice,button){
+ if(locked)return;locked=true;clearInterval(interval);let q=questions[index],correct=choice===q.correct;if(correct)points++;
+ [...document.querySelectorAll(".answer")].forEach((b,i)=>{b.disabled=true;if(i===q.correct)b.classList.add("correct");else if(i===choice)b.classList.add("wrong")});
+ let fb=document.getElementById("feedback");fb.className="feedback "+(correct?"good":"bad");
+ fb.textContent=(correct?"🌟 Excellent! ":"Not quite. ")+(q.explain||"The correct answer is "+q.opts[q.correct]+".")+(choice<0?" Time is up.":"");
+ document.getElementById("score").textContent=`⭐ ${points}`;document.getElementById("next").disabled=false;
+ if(currentMode==="millionaire"&&!correct){eliminated=true;document.getElementById("next").textContent="Finish game"}
+}
+function nextQuestion(){
+ if(!locked)return;if(currentMode==="millionaire"&&eliminated)return showResult();
+ if(index<questions.length-1){index++;render()}else showResult();
+}
+function showResult(){
+ clearInterval(interval);document.getElementById("quizArea").classList.add("hidden");document.getElementById("result").classList.remove("hidden");document.getElementById("bar").style.width="100%";
+ document.getElementById("finalScore").textContent=`${points} / ${index+1}`;let pct=Math.round(points/(index+1)*100);
+ document.getElementById("resultText").textContent=eliminated?"The contest has ended. Keep practising and try again!":pct>=80?"Excellent work! You are a grammar star!":pct>=60?"Good job! A little more practice will make you even better.":"Keep practising. You can do it!";
+}
+function backToGames(){clearInterval(interval);document.getElementById("play").classList.remove("active");document.querySelector(".section-title").scrollIntoView({behavior:"smooth",block:"start"})}
+</script>
+</body></html>
